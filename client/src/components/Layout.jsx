@@ -83,7 +83,8 @@ export default function Layout() {
       {/* Desktop Nav */}
       <nav className="hidden md:flex items-center justify-between px-6 py-3 shadow-sm sticky top-0 z-40"
         style={{ backgroundColor: 'var(--surface)', borderBottom: '1px solid var(--border)' }}>
-        <Link to="/dashboard" className="font-bold text-xl" style={{ color: 'var(--primary)' }}>
+        <Link to="/dashboard" className="flex items-center gap-2 font-bold text-xl" style={{ color: 'var(--primary)' }}>
+          <img src="/logo-kitchen-ledger.svg" alt="Kitchen Ledger Logo" className="w-6 h-6" style={{ filter: 'drop-shadow(0 2px 4px rgba(0,0,0,0.3))' }} />
           Kitchen Ledger
         </Link>
         <div className="flex items-center gap-1" ref={dropdownRef}>

@@ -91,9 +91,12 @@ export default function Login() {
       <div className="w-full max-w-sm">
         {/* Logo & Title */}
         <div className="text-center mb-8">
-          <div className="inline-flex items-center justify-center w-20 h-20 rounded-2xl mb-4 shadow-lg" style={{ backgroundColor: 'var(--surface)' }}>
-            <span className="font-bold text-3xl" style={{ color: 'var(--primary)' }}>KL</span>
-          </div>
+          <img
+            src="/logo-kitchen-ledger.svg"
+            alt="Kitchen Ledger Logo"
+            className="w-20 h-20 mx-auto mb-4"
+            style={{ filter: 'drop-shadow(0 4px 6px rgba(0,0,0,0.3))' }}
+          />
           <h1 className="text-3xl font-bold text-white drop-shadow-sm">Kitchen Ledger</h1>
           <p className="text-sm mt-2 text-white/80">Inventaris & Resep Manager</p>
         </div>
